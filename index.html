@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMIÈRE — Centro de Estética</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <div class="logo">LUMIÈRE<span>.</span></div>
+  <div class="nav-links">
+    <a onclick="goTo('servicios')">Servicios</a>
+    <a onclick="goTo('equipo')">Equipo</a>
+    <a onclick="goTo('cita')">Reservar</a>
+  </div>
+  <button class="nav-cta" onclick="goTo('cita')">Reservar cita</button>
+  <button class="hamburger" id="ham" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a onclick="goTo('servicios');toggleMenu()">Servicios</a>
+  <a onclick="goTo('equipo');toggleMenu()">Equipo</a>
+  <a onclick="goTo('cita');toggleMenu()">Reservar</a>
+</div>
+
+<section class="hero" id="hero">
+  <div class="hero-img"><img src="img/hero.jpg" alt="Lumière"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-tag">Centro de Estética · Benidorm</p>
+    <h1 class="hero-h1">El arte<br>de <em>cuidarte.</em></h1>
+    <p class="hero-desc">Tratamientos exclusivos para tu bienestar. Porque mereces sentirte extraordinaria cada día.</p>
+    <div class="hero-btns">
+      <button class="btn-light" onclick="goTo('cita')">Reservar cita</button>
+      <button class="btn-ghost" onclick="goTo('servicios')">Ver tratamientos</button>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="hs"><div class="hs-num">+3.000</div><div class="hs-label">Clientas</div></div>
+    <div class="hs-div"></div>
+    <div class="hs"><div class="hs-num">10</div><div class="hs-label">Años</div></div>
+    <div class="hs-div"></div>
+    <div class="hs"><div class="hs-num">20+</div><div class="hs-label">Tratamientos</div></div>
+  </div>
+</section>
+
+<section class="servicios" id="servicios">
+  <div class="sec-header">
+    <div><p class="sec-tag">Lo que ofrecemos</p><h2 class="sec-title">Tratamientos</h2></div>
+    <p class="sec-note">Todos los tratamientos incluyen consulta previa personalizada.</p>
+  </div>
+  <div class="sv-grid">
+    <div class="sv-card">
+      <div class="sv-img"><img src="img/serv1.jpg" alt="Facial"></div>
+      <div class="sv-info">
+        <div class="sv-name">Tratamiento Facial</div>
+        <div class="sv-desc">Limpieza profunda, hidratación y luminosidad. Adaptado a tu tipo de piel.</div>
+        <div class="sv-price">desde 60€</div>
+      </div>
+    </div>
+    <div class="sv-card">
+      <div class="sv-img"><img src="img/serv2.jpg" alt="Masaje"></div>
+      <div class="sv-info">
+        <div class="sv-name">Masaje Terapéutico</div>
+        <div class="sv-desc">Relajación profunda, drenaje linfático y tratamiento anticelulítico.</div>
+        <div class="sv-price">desde 50€</div>
+      </div>
+    </div>
+    <div class="sv-card">
+      <div class="sv-img"><img src="img/serv3.jpg" alt="Manicura"></div>
+      <div class="sv-info">
+        <div class="sv-name">Manicura & Pedicura</div>
+        <div class="sv-desc">Cuidado completo de manos y pies. Semipermanente, gel o acrílico.</div>
+        <div class="sv-price">desde 25€</div>
+      </div>
+    </div>
+    <div class="sv-card">
+      <div class="sv-img"><img src="img/serv4.jpg" alt="Láser"></div>
+      <div class="sv-info">
+        <div class="sv-name">Depilación Láser</div>
+        <div class="sv-desc">Tecnología de última generación. Resultados permanentes desde la primera sesión.</div>
+        <div class="sv-price">desde 30€/zona</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="equipo" id="equipo">
+  <p class="sec-tag">Nuestras especialistas</p>
+  <h2 class="sec-title">El Equipo</h2>
+  <div class="equipo-grid">
+    <div class="eq-card">
+      <div class="eq-img"><img src="img/equipo1.jpg" alt="Sara"></div>
+      <div class="eq-info">
+        <div class="eq-name">Sara Jiménez</div>
+        <div class="eq-role">Directora · Esteticista Senior</div>
+        <div class="eq-bio">12 años de experiencia. Especialista en tratamientos faciales y técnicas antiedad.</div>
+      </div>
+    </div>
+    <div class="eq-card">
+      <div class="eq-img"><img src="img/equipo2.jpg" alt="Paula"></div>
+      <div class="eq-info">
+        <div class="eq-name">Paula Vidal</div>
+        <div class="eq-role">Especialista Láser & Corporal</div>
+        <div class="eq-bio">Certificada en depilación láser y tratamientos corporales de alta tecnología.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cita" id="cita">
+  <div class="cita-inner">
+    <div class="sec-header">
+      <div><p class="sec-tag">Te esperamos</p><h2 class="sec-title">Reserva tu cita</h2></div>
+      <p class="sec-note">Confirmamos en menos de 1 hora.</p>
+    </div>
+    <div class="form-grid">
+      <div class="fg"><label>Nombre</label><input type="text" id="res-nombre" placeholder="Tu nombre"></div>
+      <div class="fg"><label>Teléfono</label><input type="tel" id="res-tel" placeholder="+34 600 000 000"></div>
+      <div class="fg"><label>Tratamiento</label>
+        <select><option>Tratamiento facial</option><option>Masaje terapéutico</option><option>Manicura & pedicura</option><option>Depilación láser</option><option>Otro</option></select>
+      </div>
+      <div class="fg"><label>Fecha</label><input type="date" id="res-fecha"></div>
+      <div class="fg"><label>Hora</label>
+        <select><option>09:00</option><option>09:30</option><option>10:00</option><option>10:30</option><option>11:00</option><option>11:30</option><option>16:00</option><option>16:30</option><option>17:00</option><option>17:30</option><option>18:00</option><option>18:30</option></select>
+      </div>
+      <div class="fg"><label>Especialista</label>
+        <select><option>Sara Jiménez</option><option>Paula Vidal</option><option>Sin preferencia</option></select>
+      </div>
+      <div class="fg full" style="padding:0;">
+        <button class="btn-submit" onclick="enviarCita()">Confirmar reserva →</button>
+        <div class="success-msg" id="success-msg">✓ Reserva recibida — te confirmamos en menos de 1 hora</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contacto" id="contacto">
+  <div class="contacto-grid">
+    <div class="ci"><div class="ci-dot"></div><div><h4>Dirección</h4><p>Calle del Mar 14, Benidorm<br>03503, Alicante</p></div></div>
+    <div class="ci"><div class="ci-dot"></div><div><h4>Horario</h4><p>Lunes a viernes — 9:00 a 20:00<br>Sábado — 9:00 a 15:00</p></div></div>
+    <div class="ci"><div class="ci-dot"></div><div><h4>WhatsApp</h4><p>+34 965 222 333</p></div></div>
+    <div class="ci"><div class="ci-dot"></div><div><h4>Email</h4><p>hola@lumiere-benidorm.es</p></div></div>
+  </div>
+</section>
+
+<footer><p>© 2025 <span>LUMIÈRE</span> Centro de Estética · Benidorm</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
